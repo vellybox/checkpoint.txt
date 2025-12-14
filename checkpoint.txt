@@ -1,0 +1,40 @@
+algorithme: Analyse_phrase
+variables: longueur , mots , voyelles :entier
+           car: caractere
+Debut
+
+// Initialisation de compteurs
+     longueur <- 0
+     mots<- 0
+     voyelles <- 0
+
+// determination du nombre
+     Tant que (car != ' . ') Faire
+         
+        longueur <- longueur + 1
+        Si (car=" ") Alors
+            mots + 1
+        
+            
+        Finsi
+
+        si (car = "a" ou car="o" ou car="e" ou car="u" ou car="i" ou car="A" ou car="O" ou car="E" ou car="U" ou car="I")
+        voyelles <- voyelles + 1
+
+        Finsi
+        // lecture du derniere caractere
+
+        lire(car)
+
+        //Affichage des resultats
+        ecrire("la longueur est ", longueur )
+        ecrire("le nombre de mots est", mots)
+        ecrire("le nombre de voyelles est ," voyelles)
+
+
+     FinFaire
+
+
+
+
+Fin
